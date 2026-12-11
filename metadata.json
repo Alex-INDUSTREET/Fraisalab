@@ -1,0 +1,8 @@
+{
+  "name": "CN FraisaLab 3axes — Simulateur de Fraisage \u0026 Outils Coupants",
+  "description": "Application interactive pour découvrir le fonctionnement d\u0027un tour à métaux, configurer le brut et les outils coupants standards ISO, et simuler l\u0027enlèvement de matière avec formation de copeaux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
